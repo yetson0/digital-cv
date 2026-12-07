@@ -28,7 +28,7 @@ cv update:
 
 ### / soft
 	lead ****-   | cross-functional teams of 50+, business
-	pm ****-     | HLD, technical, roadmaps, budget, devops, SDLC
+	pm ****-     | high-level planning, technical, roadmaps, budget, devops, SDLC
 	agile ****-  | jira admin, youtrack, scrum, kanban
 	docs ****-   | legal contracts, agreements, reporting, ISO
 
