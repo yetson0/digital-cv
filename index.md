@@ -7,7 +7,7 @@
 
 -->
 
-<!-- updated: Nov 2026 -->
+<!-- updated: Dec 2026 -->
 
 # Wlodo Sidorczuk // IT cv
 
@@ -27,10 +27,10 @@ cv update:
 ## Skills.
 
 ### / soft
-	lead ****-   | leadership, managing teams, agile, scrum
-	pm ****-     | technical PM, roadmaps, supervision, budget, business
-	agile ****-  | jira admin, youtrack, agile scrum/kanban, SDLC
-	docs ****-   | contracts, legal documents, agreements, reports, manuals
+	lead ****-   | cross-functional teams of 50+, business
+	pm ****-     | HLD, technical, roadmaps, budget, devops, SDLC
+	agile ****-  | jira admin, youtrack, scrum, kanban
+	docs ****-   | legal contracts, agreements, reporting, ISO
 
 ### / it
 	unix **---   | bash, scripting, admin
@@ -39,14 +39,15 @@ cv update:
 	py **---     | data science, pandas, matplotlib, numpy, streamlit
 	devops *---- | docker, docker-compose, terraform, aws, gcp
 	web **---    | html, css, deployments, js, react, figma design
-	db *----     | sql, mongodb, json
-	docs ***--   | software, confluence, markdown, diagraming
+	db **---     | sql, mongodb, json
+	docs ***--   | technical documentation, confluence, markdown, architecture diagrams
 	z80 ***--    | assembly, low level programming
-	google **--- | Google Workspace, groups, scripting automation 
+	google ***-- | Google Workspace, groups, scripting automation 
+	cloud **---  | AWS, GCP, cost optimization
 
 ### / cgi
 	2d ****-   | advanced photoshop, illustrator, indesign, figma
-	3d ***--   | maya, 3dmax, sketchup, shaders, rendering, pipelines
+	3d ****-   | maya, 3dmax, sketchup, shaders, rendering, pipelines
 	cad *****  | autocad tutor knowledge
 	draw ****- | strong freehand architectural drawing skills
 
@@ -61,37 +62,72 @@ Identity & Access Management (IAM): Drove implementation process for enterprise-
 
 Software Development Life Cycle (SDLC): Guardian of the process, tools, CI/CD pipelines, and team workflows, release management for distributed systems to guarantee uptime across live production instances.
 
-AI Governance: Managed the company-wide initiative to implement AI solutions across company, from early adoption to production integration .
+AI Governance: Managed the company-wide initiative to implement and build AI solutions across company, from early adoption to production integration.
 
-Optimized operational workflows and processes within teams, providing automations for enhanced outcome and delivery while minimizing issues. 
+Supported API Gateway implementation within the comapny-wide enterprise data exchange architecture, strengthening authorization, observability and traffic governance.
+
+Cloud (AWS) cost overview and optimization.
+
+Solidifying workflows and operational processes within teams, providing automation for enhanced outcome and delivery while minimizing issues and security impact.
 
 Technical Documentation & Architecture: Authored comprehensive technical specifications, infrastructure diagrams, and project documentation to standardize best practices and streamline team onboarding.
 
-Contributed to Security Team for successful cybersecurity ISO27001 certification.
+Contributed to Security Team for successful cybersecurity ISO 27001 certification.
 
 `Nov 2023-Aug 2024`
 **Mighty-Koi** *Lead Senior Gamedev Producer. Full-time (1y)*
 
-Vertical slice production for *The Night Wanderer* game. Initialized project, roadmap, fundamental technical development setup with team processes. High-level and sprint planning and daily team management of 50 developers. Release management, setup, managing scrum, content for project along with design and software documentation. Deep understanding of all production pipelines, processes and menthoring. Administrating Jira, Confluence, Slack, Google Workspace for teams. Co-developed Devops setup for Perforce & Unreal enigine. Stakeholders reporting and risk management.
+Vertical Slice & Roadmap: Led production of the Vertical Slice for *The Night Wanderer* game, establishing project roadmaps, technical foundations, and cross-functional team workflows.
+
+Directed high-level planning, daily stand-ups, and weekly Agile Delivery sprints across a 50+ person multidisciplinary team. Managed release cycles, environment setups, Scrum, asset and content production pipelines, design and technical documentation.
+
+Mentored team members across production pipelines and operational workflows to improve delivery consistency. Administered Jira, Confluence, Slack, and Google Workspace to standardize collaboration and knowledge sharing.
+
+Developed DevOps infrastructure and version-control workflows for Unreal Engine and Perforce.
+
+Delivered regular stakeholder reporting and proactive risk management to keep milestones on track.
+
 
 `2022-Jun 2024`
 **National Institute for Public Health, Poland.** *Senior Data Scientist, Software Developer, Solutions Architect. Part-time (2.5y)* 
 
-Data analysis and research on health and population risks factor topics. Cooperation with ICM Warsaw University on pandemic Covid-19 preparedness using agent-based modelling predictions. Designed & delivered EU Grant Project: a dockerized application for Covid alerting system in waste waters. Developed in Python, Pandas, GeoPandas, Matplotlib and Docker.
+Data Analysis and research on health and population risks factors topic. 
+
+Coperated on pandemic *Covid-19* preparedness with ICM Warsaw University using agent-based modelling predictions, an advisory board to the Ministry of Health in Poland.
+
+Designed & delivered EU Grant Project: a dockerized application for Covid alerting system in waste waters. Developed in Python, Pandas, GeoPandas, Matplotlib and Docker.
 
 `Oct 2023-Dec 2024`
 **Blockbit.es** *Technical Project Manager, Junior Rust Developer. Part-time (1y)*
 
-Lead production of *The Unicorn Jump* mobile game developed in Unity. Managed multidisciplinary team of 5. Started as Rust developer then Technical PM. Provided services for Casper blockchain, application development. Co-developed various websites and docker containerized apps.
+Managed a multidisciplinary team of developers, coordinating delivery, workflows, and technical execution.
+
+Transitioned from Rust development into Technical Project Management, leading production of the *The Unicorn Jump* mobile game in Unity.
+
+Delivered services for the *Casper* blockchain ecosystem alongside application development.
+
+Co-developed web applications and Docker-containerized services to support deployments and product delivery.
 
 `2022-Oct 2023`
 **Vile Monarch** *GameDev Producer. Full-time (2y)*
 
-Game Production and Team Management in distributed model. Produced and sucessfully released *Floodland* game, couple prototypes and game pitches. Developed game localization system (Python, Google Workspace). Responsible for Scrum/Agile administration, JetBrains Youtrack proficient. Set new company standards with focus on process automatization, deployed time estimation prediction system. 
+Game Production and Team Management in distributed model. Delivered game production and cross-functional team workflows, guiding *Floodland* game through release alongside multiple prototypes and game pitches.
 
-**University of Detroit Mercy, USA.** _Unix Administrator, Architecture Computer Lab Assistant._  Responsible for tutoring students 3D modelling and drafting, Unix systems & accounts management.
+Built an automated game localization system using Python and Google Workspace to streamline content workflows.
 
-**Technical University of Warsaw, PL.** _University's Department Unix system administrator, Lecturer (2y)_ University's department Unix systems admin. Lecturer in the computer lab, assistance to students, CAD proficency and 3D tutoring in the Architecture Department.
+Administered Scrum/Agile practices and JetBrains YouTrack to maintain visibility, sprint cadence, and delivery alignment.
+
+Upgraded studio standards centered on process automation, including deploying a time-estimation prediction system.
+
+**University of Detroit Mercy, USA.** _Unix Administrator, Architecture Computer Lab Assistant._
+
+Administered Unix systems and user accounts while supporting computer lab operations.
+Tutored architecture students in 3D modeling and technical drafting.
+
+**Technical University of Warsaw, PL.** _University's Department Unix system administrator, Lecturer (2y)_
+
+Administered department-level Unix systems at the Faculty of Architecture and Urban Planning at the Technical University of Warsaw.
+Lectured in computer lab sessions and mentored students in CAD and 3D modeling workflows.
 
 
 ### /architecture
@@ -117,7 +153,7 @@ Helicopters & Aviation Industry experience (12y).
 
 
 ## Education.
-**Warsaw School of Computer Science.** Python programming, Javascript, React, Cybersecurity. 
+**School of Computer Science, Warsaw, Poland.** Cybersecurity and Programming, Python, Javascript, React.
 
 **Technical University of Warsaw, Poland.** Faculty of Architecture and Urban Design, *Master's Degree, Engineer, Architect* diploma.
 
@@ -184,5 +220,5 @@ Publications:
 
 
 ## Research & interests
-Bigdata, Gamedev Community, Ultralight trekking, trail running, mountaineering.
+Harnessing AI, Bigdata, Gamedev Community, Ultralight trekking, trail running, mountaineering.
 
